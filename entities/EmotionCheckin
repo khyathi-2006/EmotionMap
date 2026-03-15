@@ -1,0 +1,39 @@
+{
+  "name": "EmotionCheckin",
+  "type": "object",
+  "properties": {
+    "emotion": {
+      "type": "string",
+      "enum": [
+        "happy",
+        "relaxed",
+        "stressed",
+        "tired",
+        "excited",
+        "sad"
+      ],
+      "description": "The emotion the user is feeling"
+    },
+    "latitude": {
+      "type": "number",
+      "description": "Latitude coordinate of the check-in location"
+    },
+    "longitude": {
+      "type": "number",
+      "description": "Longitude coordinate of the check-in location"
+    },
+    "location_name": {
+      "type": "string",
+      "description": "Human-readable name of the location"
+    },
+    "note": {
+      "type": "string",
+      "description": "Optional note about how the user feels"
+    }
+  },
+  "required": [
+    "emotion",
+    "latitude",
+    "longitude"
+  ]
+}

@@ -1,0 +1,16 @@
+@import 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
+
+.emotion-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+  border: 1px solid #e2e8f0 !important;
+}
+
+.leaflet-popup-tip {
+  box-shadow: none !important;
+}
